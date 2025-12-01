@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<Locations >
+  <Project>
+    <vfs_file>C:\GNAT\PROIEKTUA\geme.gpr</vfs_file>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>C:\GNAT\PROIEKTUA\geme.gpr</vfs_project>
+      <vfs_file>C:\GNAT\PROIEKTUA\src\geme.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 4" line=" 3" >
+      <vfs_project>C:\GNAT\PROIEKTUA\geme.gpr</vfs_project>
+      <vfs_file>C:\GNAT\PROIEKTUA\src\pckg_utilidades.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 4" line=" 3" >
+      <vfs_project>C:\GNAT\PROIEKTUA\geme.gpr</vfs_project>
+      <vfs_file>C:\GNAT\PROIEKTUA\src\pckg_utilidades.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 4" line=" 3" >
+      <vfs_project>C:\GNAT\PROIEKTUA\geme.gpr</vfs_project>
+      <vfs_file>C:\GNAT\PROIEKTUA\src\pack_manejo_arrays.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 4" line=" 3" >
+      <vfs_project>C:\GNAT\PROIEKTUA\geme.gpr</vfs_project>
+      <vfs_file>C:\GNAT\PROIEKTUA\src\pack_manejo_arrays.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 4" line=" 3" >
+      <vfs_project>C:\GNAT\PROIEKTUA\geme.gpr</vfs_project>
+      <vfs_file>C:\GNAT\PROIEKTUA\src\pack_tipos.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 4" line=" 3" >
+      <vfs_project>C:\GNAT\PROIEKTUA\geme.gpr</vfs_project>
+      <vfs_file>C:\GNAT\PROIEKTUA\src\pack_tipos.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 4" line=" 3" >
+      <vfs_project>C:\GNAT\PROIEKTUA\geme.gpr</vfs_project>
+      <vfs_file>C:\GNAT\PROIEKTUA\src\pack_maqueta.adb</vfs_file>
+    </file_marker>
+    <file_marker current="true" column=" 4" line=" 3" >
+      <vfs_project>C:\GNAT\PROIEKTUA\geme.gpr</vfs_project>
+      <vfs_file>C:\GNAT\PROIEKTUA\src\pack_maqueta.ads</vfs_file>
+    </file_marker>
+  </Project>
+</Locations>
